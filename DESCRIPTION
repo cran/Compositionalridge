@@ -1,8 +1,8 @@
 Package: Compositionalridge
 Type: Package
 Title: Ridge Regression for Compositional Data
-Version: 1.0
-Date: 2026-10-22
+Version: 1.1
+Date: 2026-11-26
 Authors@R: c(person("Michail", "Tsagris", role = c("aut", "cre"), email = "mtsagris@uoc.gr"),
              person("Christos", "Adam", role = c("aut"),
              email = "pada4m4@gmail.com", comment = c(ORCID = "0009-0003-3244-7034")))
@@ -16,8 +16,8 @@ LinkingTo: Rcpp, RcppArmadillo
 Encoding: UTF-8
 Config/roxygen2/version: 8.1.1
 NeedsCompilation: yes
-Packaged: 2026-10-22 12:01:13 UTC; mtsag
+Packaged: 2026-11-26 08:09:47 UTC; mtsag
 Author: Michail Tsagris [aut, cre],
   Christos Adam [aut] (ORCID: <https://orcid.org/0009-0003-3244-7034>)
 Repository: CRAN
-Date/Publication: 2026-11-04 20:10:08 UTC
+Date/Publication: 2026-11-26 09:10:08 UTC
